@@ -43,6 +43,4 @@ public class FileTaskTrackerRepository implements TaskTrackerRepository {
             throw new RuntimeException("Failed to write to file with exception : ", e);
         }
     }
-    
-    
 }

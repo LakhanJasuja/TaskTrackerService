@@ -121,15 +121,5 @@ public class TaskTrackerServiceImpl implements TaskTrackerService {
         return allTasks.stream()
                         .filter(t -> status.equals(t.getStatus()))
                         .collect(Collectors.toList());
-    }
-
-
-
-
-
-
-    
-
-    
-    
+    } 
 }
