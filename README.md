@@ -2,6 +2,9 @@
 
 A command-line task management application built with Spring Boot that allows you to track your tasks with different statuses.
 
+**Project URL:** https://roadmap.sh/projects/task-tracker  
+**Repository:** https://github.com/LakhanJasuja/TaskTrackerService/
+
 ## Features
 
 - Add new tasks
